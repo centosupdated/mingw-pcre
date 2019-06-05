@@ -60,7 +60,7 @@ Patch10:        pcre-8.38-Fix-by-hacking-another-length-computation-issue.patch
 Patch11:        pcre-8.38-Fix-get_substring_list-bug-when-K-is-used-in-an-asse.patch
 
 BuildArch:	noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 BuildRequires:	redhat-rpm-config
 
@@ -103,7 +103,7 @@ for the POSIX-style functions is called pcreposix.h.
 Summary:       Static version of the mingw32-pcre library
 Requires:      mingw32-pcre = %{version}-%{release}
 BuildArch:     noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 %description -n mingw32-pcre-static
 Static version of the mingw32-pcre library.
@@ -126,7 +126,7 @@ for the POSIX-style functions is called pcreposix.h.
 Summary:       Static version of the mingw64-pcre library
 Requires:      mingw64-pcre = %{version}-%{release}
 BuildArch:     noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 %description -n mingw64-pcre-static
 Static version of the mingw64-pcre library.
